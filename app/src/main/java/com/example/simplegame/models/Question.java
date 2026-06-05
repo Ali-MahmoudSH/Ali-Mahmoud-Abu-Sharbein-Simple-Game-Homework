@@ -1,0 +1,24 @@
+package com.example.simplegame.models;
+
+public class Question {
+    private int correctAnswer;
+    private String question;
+    private String[] options;
+    public Question(String question, String[] options, int correctAnswer) {
+        this.question = question;
+        this.options = options;
+        this.correctAnswer = correctAnswer;
+    }
+
+    public String getQuestion() {
+        return question;
+    }
+
+    public String[] getOptions() {
+        return options;
+    }
+
+    public int getCorrectAnswer() {
+        return correctAnswer;
+    }
+}
